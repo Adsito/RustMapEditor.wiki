@@ -1,4 +1,4 @@
-### RustMapMaking Wiki Home:
+# RustMapMaking Wiki Home:
 
  ## [RoadMap](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/projects/1)
  ## [Discord](https://discord.gg/VQruSpk)
