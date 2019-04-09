@@ -16,11 +16,9 @@
 7. If you are updating a previous install of the editor, simply delete the old editor folder and re-export the zip file to the same location.
 
 ## Navigating Unity:
-[Editor Manual](https://docs.unity3d.com/Manual/LearningtheInterface.html)
-
-[Terrain Manual](https://docs.unity3d.com/Manual/terrain-Tools.html)
-
-[Prefab Manual](https://docs.unity3d.com/Manual/Transforms.html)
+[Editor Basics Manual](https://docs.unity3d.com/Manual/LearningtheInterface.html)
+[Terrain Tools Manual](https://docs.unity3d.com/Manual/terrain-Tools.html)
+[Prefab Tools Manual](https://docs.unity3d.com/Manual/Transforms.html)
 
 ## Navigating the Editor:
 
