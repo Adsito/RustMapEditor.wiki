@@ -1,4 +1,4 @@
-Welcome to the unity-editor wiki!
+### RustMapMaking Wiki Home:
 
-TODO:
-Complete this wiki
+* [RoadMap](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/projects/1)
+* [Discord](https://discord.gg/VQruSpk)
