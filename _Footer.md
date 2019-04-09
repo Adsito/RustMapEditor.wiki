@@ -1,1 +1,0 @@
-![](https://cdn.discordapp.com/attachments/506929717656551434/529789158701662208/rustmapping-logoproto.png)
