@@ -96,3 +96,7 @@ If you navigate to the prefabs section you will see a text box, copy and paste t
 - Rust's alphamaps resolution can only go up to 2048, so maps made over 4096 in size will have less detail per tile as the heightmap will be twice the resolution.
 - If the scene view camera clips through the terrain when too close, click on the terrain with Middle Mouse Button to have Unity refocus on the terrain and turn off clipping of the terrain.
 
+## Terrain Tools:
+
+## Prefab Tools:
+
