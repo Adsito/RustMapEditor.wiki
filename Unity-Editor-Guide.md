@@ -98,5 +98,8 @@ If you navigate to the prefabs section you will see a text box, copy and paste t
 
 ## Terrain Tools:
 
+Insert list of Unity Terrain tools here.
+
 ## Prefab Tools:
 
+To be completed
