@@ -8,4 +8,4 @@
 
 ### [RoadMap](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/projects/1)
 
-### [![Discord](https://img.shields.io/discord/503695639918411788.svg?label=Discord)](https://discord.gg/HPmTWVa)
+### [Discord](https://discordapp.com/invite/HPmTWVa)
