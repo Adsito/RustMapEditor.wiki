@@ -8,7 +8,7 @@
 
 ## Installation:
 1. [Download Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe)
-2. [Download Unity 2019.1.2](https://unity3d.com/get-unity/download/archive) Click the green Unity Hub icon from the list.
+2. [Download Unity 2019.1.3](https://unity3d.com/get-unity/download/archive) Click the green Unity Hub icon from the list.
 3. [Download the Editor](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/archive/master.zip)
 4. Unzip the file to a place on your PC.
 5. In Unity Hub, click open in the top right and select the Rust-Map-Editor-Unity-master folder.
