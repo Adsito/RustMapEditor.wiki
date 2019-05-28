@@ -17,7 +17,7 @@
 
 ## Navigating Unity:
 * [Editor Basics Manual](https://docs.unity3d.com/Manual/LearningtheInterface.html)
-* [Terrain Tools Manual](https://docs.unity3d.com/Manual/terrain-Tools.html)
+* [Terrain Tools Manual](https://docs.unity3d.com/Packages/com.unity.terrain-tools@1.1/manual/)
 * [Prefab Tools Manual](https://docs.unity3d.com/Manual/Transforms.html)
 
 ## Navigating the Editor:
