@@ -96,9 +96,8 @@ Prefabs are shown in the editor as white cubes. Prefabs also have an option to l
 - If the scene view camera clips through the terrain when too close, click on the terrain with Middle Mouse Button to have Unity refocus on the terrain and turn off clipping of the terrain.
 
 ## Terrain Tools:
-
-Insert list of Unity Terrain tools here.
+[Terrain Manual](https://docs.unity3d.com/Packages/com.unity.terrain-tools@1.1/manual/)
 
 ## Prefab Tools:
 
-To be completed
+[Prefab Tools Manual](https://docs.unity3d.com/Manual/Transforms.html)
