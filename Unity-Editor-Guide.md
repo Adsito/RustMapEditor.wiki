@@ -43,7 +43,6 @@ Again with `MapIO` selected you can switch between editing different map feature
 
 ### 4) Using Prefabs
 Prefabs are shown in the editor as white cubes. Prefabs also have an option to load them from the game files if required.
-If you navigate to the prefabs section you will see a text box, copy and paste the directory to your Rust Asset Bundle file here. Then click Load Prefabs to start loading the game prefabs in. This can take a few minutes depending on your PC. 
 
 #Note: 
 - Warning: Unity will use a lot RAM if you load prefabs from the game files. So don't attempt to load prefabs with any unsaved changes.
