@@ -26,10 +26,8 @@ Biomes handle a variety of attributes including:
 Although some changes are purely cosmetic, biomes have influence on the gameplay of your map. Having your whole map "Arctic" biome will result in no food/hemp spawns on your map. Keep this in mind when working with your Biome layer. You should try and include all types of Biomes in your map.
 
 Biomes:
-* Arid
-* Temperate
-* Tundra
-* Arctic
+
+    Arid, Temperate, Tundra, Arctic
 
 All Biomes are painted onto the same layer and therefore cannot be combined/stacked.
 
