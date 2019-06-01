@@ -11,14 +11,8 @@
 The Ground Layer handles cosmetic textures. This is the flat texture painted onto the terrain. This also includes foliage type displayed on the terrain such as grass, flowers, etc.
 
 Ground Types:
-* Dirt
-* Forest
-* Grass
-* Gravel
-* Rock
-* Sand
-* Snow
-* Stones
+
+    Dirt, Forest, Grass, Gravel, Rock, Sand, Snow, Stones
 
 ## Biome
 Biomes handle a variety of attributes including:
