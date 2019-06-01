@@ -51,3 +51,35 @@ Monuments/Prefabs handle the physical collision for the terrain layer. So adding
 ## Topology
 Topologies represent the zones where a map will autospawn items, vehicles, loot and resources. There is 31 different topology layers that you can edit.
 
+Topologies:
+* Field 
+* Cliff      
+* Summit     
+* Beachside  
+* Beach    
+* Forest     
+* Forestside 
+* Ocean      
+* Oceanside  
+* Decor      
+* Monument   
+* Road       
+* Roadside   
+* Swamp      
+* River      
+* Riverside  
+* Lake       
+* Lakeside   
+* Offshore   
+* Powerline  
+* Runway     
+* Building   
+* Cliffside  
+* Mountain   
+* Clutter    
+* Alt        
+* Tier0      
+* Tier1      
+* Tier2      
+* Mainland   
+* Hilltop    
