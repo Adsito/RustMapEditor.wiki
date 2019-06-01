@@ -50,36 +50,8 @@ Monuments/Prefabs handle the physical collision for the terrain layer. So adding
 
 ## Topology
 Topologies represent the zones where a map will autospawn items, vehicles, loot and resources. There is 31 different topology layers that you can edit.
+[You can find the list for autospawning here.](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Topology-AutoSpawns)
 
 Topologies:
-* Field 
-* Cliff      
-* Summit     
-* Beachside  
-* Beach    
-* Forest     
-* Forestside 
-* Ocean      
-* Oceanside  
-* Decor      
-* Monument   
-* Road       
-* Roadside   
-* Swamp      
-* River      
-* Riverside  
-* Lake       
-* Lakeside   
-* Offshore   
-* Powerline  
-* Runway     
-* Building   
-* Cliffside  
-* Mountain   
-* Clutter    
-* Alt        
-* Tier0      
-* Tier1      
-* Tier2      
-* Mainland   
-* Hilltop    
+
+      Field, Cliff, Summit, Beachside, Beach, Forest, Forestside, Ocean, Oceanside, Decor, Monument, Road, Roadside, Swamp, River, Riverside, Lake, Lakeside, Offshore, Powerline, Runway, Building, Cliffside, Mountain, Clutter, Alt, Tier0, Tier1, Tier2, Mainland, Hilltop    
