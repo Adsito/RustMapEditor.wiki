@@ -54,46 +54,7 @@ Prefabs are shown in the editor as white cubes. Prefabs also have an option to l
 
 #Note: 
 - Warning: Unity will use a lot RAM if you load prefabs from the game files. So don't attempt to load prefabs with any unsaved changes.
-	
-### 5) Rotating Maps
-	- Rotate Clockwise or Counterclockwise.
-	- Rotate All Splatmaps (Ground, Biome, Alpha, Topology), Prefabs, Paths and Heightmaps (Land and Water).
-	- To rotate map, select MapIO and select either 'Rotate 90° or Rotate 270°'
-	
-### 6) Generating Layers
-	- Generate certain Ground, Biome and Topology layers based on certain rules.
-	
-	Ground: 
-	Sand = 0 - 502
-	Rock = Slopes of 45° or higher
-	
-	Biome:	
-	Arctic = 750 - 1000
-	
-	Topology: 
-	Cliff = Slopes of 50° or higher
-	Ocean = 0 - 498
-	Offshore = 0 - 475
-	Beach = 500 - 502
-	Oceanside = 500 - 502
-	Mainland = 500 - 1000
-	Tier 0 = Bottom third of map
-	Tier 1 = Middle third of map
-	Tier 2 = Top third of map
-	
-### 7) Painting Layers
-	- Paint layers based on height, slope, area and clear layers.
-	- Paint any areas where the alpha is active with rock texture, to remove floating grass ingame.
-	- Paint topologies, ground and biome layers if another layer has a selected texture.
-		eg: Paint all snow textures with arctic or snow biomes.
-	- Toggle blending within certain parameters in the Slope and Height tools.
-	- Invert Topology and Alpha layers.
 
-### 8) Copying Layers
-	- Copy a texture from one layer, and paint it to another.
-	  eg: For every Grass texture on the Ground map, paint the biome to be Temperate.
-	- For topologies, copying and pasting will reference the active texture (The Green Texture)
-	- You cannot currently copy the inactive topology layer, this will be fixed soon.
 ### Notes
 - Maps need to be hosted on websites in order for other players to download them (You can use a local path if just testing on your own network)
 - If you get a FileMismatch error that means you already have the file but it doesn't match the one on the server. To delete the copy of the map on your PC just open console in game by hitting F1 and look for the map file name it was trying to download. Then find it in this directory "C:\Program Files (x86)\Steam\steamapps\common\Rust\maps" and delete it. If you're still getting this error that means the server already has the map but it doesn't match the one being downloaded from the website. 
