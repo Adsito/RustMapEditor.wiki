@@ -4,13 +4,17 @@
 * ### [Nodes](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Node-System#nodes-1) 
 
 ## Basics
-### Opening a graph
-The Node Graphs can be found in the Assets directory of Unity, in the NodePresets folder.
-To open one, simply double click.
+### Creating/Opening
+Node Graphs can be created, and opened in the Tools/Generation tab of the Rust Map Editor window.
+To create a new graph, click the + button on the list, and a new graph will be created and populate the list.
 
-Alternatively a Node Graph can be opened through the Tool/Generation tab of Rust Map Editor window.
+To open a graph, in the same list click the open button. You can also run a graph from here if desired.
 
 ![Node Preset Menu](http://puu.sh/DHAKM/7893907739.png)
+### Renaming/Deleting
+Renaming and deleting graphs is handled inside the graph window, in the graph's toolbar. You can also run a graph from this toolbar.
+
+![Graph Toolbar](http://puu.sh/DHB4M/e1f0986d7f.png)
 
 ### Graph Preferences
 The Node Graphs have preferences the user can change, including autosave. To navigate to the preference menu, simply right click anywhere on the graph, and click preferences.
