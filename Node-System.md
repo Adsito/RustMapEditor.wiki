@@ -1,7 +1,7 @@
 # Node System
 
 ### Table of Contents:
-* ### [Basics](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Node-System/_edit#basics-1)     
+* ### [Basics](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Node-System/#basics-1)     
 
 * ### [Nodes](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Node-System#nodes-1) 
 
