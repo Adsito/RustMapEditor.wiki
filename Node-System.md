@@ -6,6 +6,11 @@
 * ### [Nodes](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Node-System#nodes-1) 
 
 ## Basics
+### Opening a graph
+The Node Graphs can be found in the Assets directory of Unity, in the NodePresets folder.
+To open one, simply double click.
+
+Alternatively a Node Graph can be opened through the Tool/Generation tab of Rust Map Editor window.
 
 ## Nodes
 ### Start Node
