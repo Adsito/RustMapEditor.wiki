@@ -30,16 +30,16 @@
 
 ## Navigating the Editor:
 
-
-
 ### 1) Opening the Project
 Open Unity Hub, and click the project name to launch Unity and into the project.
 
 ### 2) Loading a Map
-On the left side of the editor screen, in the Hierarchy you will see all of the object the scene contains. Click on the `MapIO` object and you will notice map options on the right side of the editor in the Inspector. Import/Export buttons are to load and save .map files.
+![RustMapEditor](http://puu.sh/DHBvg/4fe59f05ff.png)
+
+On the top of the screen you will see a button called Rust Map Editor, this will open up a dropdown. All editor tools will be found in either the main menu, or terrain tools for the terrain brushes. To load a map open the main menu and click load map.
 
 ### 3) Editing Map Features
-Again with `MapIO` selected you can switch between editing different map features. The dropdown list will contain Ground, Biome, Alpha, and Topology. Simply select a feature you would like to edit and then click on `Land` in the Hierarchy. From there you will see the Terrain component on the right side in the Inspector. Changing the terrain height will change the heightmap no matter which feature you are editing. To change features go to the texture painting tool on the terrain options. Depending on which feature you are editing there will be different textures available to use.
+Again with Menu selected you can switch between editing different map features. The dropdown list will contain Ground, Biome, Alpha, and Topology. Simply select a feature you would like to edit and then click on `Land` in the Hierarchy. From there you will see the Terrain component on the right side in the Inspector. Changing the terrain height will change the heightmap no matter which feature you are editing. To change features go to the texture painting tool on the terrain options. Depending on which feature you are editing there will be different textures available to use.
 
 <b>What are the different features you can edit?</b>
 - <b>Ground</b>: The ground textures you see when walking around in game. (Sand, dirt, rock, grass, etc.)
