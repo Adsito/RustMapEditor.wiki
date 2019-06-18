@@ -3,7 +3,7 @@
 
 * ### [Nodes](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Node-System#nodes-1) 
 
-## Basics
+# Basics
 ### Creating/Opening
 Node Graphs can be created, and opened in the Tools/Generation tab of the Rust Map Editor window.
 To create a new graph, click the + button on the list, and a new graph will be created and populate the list.
@@ -23,7 +23,8 @@ The Node Graphs have preferences the user can change, including autosave. To nav
 
 ![PreferenceMenu](http://puu.sh/DHAR3/6c84306f97.png)
 
-## Nodes
+# Nodes
+## Core Nodes
 ### Start Node
 ![StartNode](http://puu.sh/DHAMK/6cf6caf0ce.png)
 
@@ -40,6 +41,7 @@ The TexturesNode handles the Texture to be painted by any of the Paint Nodes.
 
 The TexturesNode needs to be connected to a Paint Node, else when it is run it will not paint, and skip to the next node in the graph.
 
+## Paint Nodes
 ### Paint Height Node
 ![PaintHeightNode](http://puu.sh/DHAUE/5542cc0707.png)
 
