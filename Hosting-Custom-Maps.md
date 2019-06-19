@@ -1,6 +1,6 @@
 ## Table of Contents
 * [Server Settings](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Hosting-Custom-Maps#server-settings)
-* [Map File](mapfile)
+* [Map File](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Hosting-Custom-Maps#map-files)
 * [Common Issues](issues)
 
 ### Server Settings
