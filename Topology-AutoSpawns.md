@@ -1,4 +1,4 @@
-# Topology Spawns:
+# Topology Spawns
  
 ### Loot
     Biome: Arid, Temperate, Tundra, Arctic
