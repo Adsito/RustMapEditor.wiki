@@ -1,7 +1,7 @@
 ## Table of Contents
-* [Server Settings](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Hosting-Custom-Maps#server-settings)
-* [Map File](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Hosting-Custom-Maps#map-files)
-* [Common Issues](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Hosting-Custom-Maps#common-issues)
+* [Server Settings](#server-settings)
+* [Map File](#map-files)
+* [Common Issues](#common-issues)
 
 ### Server Settings
 Custom maps need certain settings set on the server before it will be able to load.
