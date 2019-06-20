@@ -7,6 +7,8 @@
 Custom maps need certain settings set on the server before it will be able to load.
 
 Dedicated servers will have there own settings menus. Only server.levelurl should be set when hosting a custom map.
+All other level related settings should be removed.
+
 A common server settings batch file for a custom map server might look like this. Dedicated servers will have slightly different configs. The mandatory fields for a batch file are below.
 
 
@@ -14,7 +16,7 @@ A common server settings batch file for a custom map server might look like this
       server.port 28016 
       server.hostname "Your Server Name Here" ^
       rcon.port 28017 ^
-      rcon.password 12345` ^
+      rcon.password 12345 ^
       rcon.web 1 ^
       server.description "Server description here" ^
       server.maxplayers 100 ^
