@@ -1,9 +1,9 @@
 ### Table of Contents:
-* [Installation](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Unity-Editor-Guide#installation)
-* [Navigating Unity](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Unity-Editor-Guide#navigating-unity)
-* [Navigating the Editor](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Unity-Editor-Guide#navigating-the-editor)
-* [Terrain Tools](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Unity-Editor-Guide#terrain-tools)
-* [Prefab Tools](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/Unity-Editor-Guide#prefab-tools)
+* [Installation](#installation)
+* [Navigating Unity](#navigating-unity)
+* [Navigating the Editor](#navigating-the-editor)
+* [Terrain Tools](#terrain-tools)
+* [Prefab Tools](#prefab-tools)
 
 
 ## Installation:
