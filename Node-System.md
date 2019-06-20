@@ -42,14 +42,39 @@ The TexturesNode handles the Texture to be painted by any of the Paint Nodes.
 The TexturesNode needs to be connected to a Paint Node, else when it is run it will not paint, and skip to the next node in the graph.
 
 ## Paint Nodes
+
+**Paint Nodes can all be identified by their purple tints.**
+
 ### Paint Height Node
 ![PaintHeightNode](http://puu.sh/DHAUE/5542cc0707.png)
 
-The PaintHeightNode will paint the terrain within the height range selected with the texture inputted in by the TexturesNode. 
+The PaintHeightNode will paint the terrain within the height range selected with the texture inputted by the TexturesNode. 
+
+**A solid texture is applied in the range highlighted in bold.**
+
 It also has the option to blend the texture out gradually, based on how close it is to the solid height range.
 
 ### Paint Slope Node
 ![PaintSlopeNode](http://puu.sh/DIpgi/452b998b84.png)
 
-The PaintSlopeNodewill paint the terrain within the slope range selected with the texture inputted in by the TexturesNode. 
+The PaintSlopeNode will paint the terrain within the slope range selected with the texture inputted by the TexturesNode.
+
+**A solid texture is applied in the range highlighted in bold.**
+ 
 It also has the option to blend the texture out gradually, based on how close it is to the solid slope range.
+
+### Paint Layer Node
+![PaintLayerNode](http://puu.sh/DIpja/8314aef039.png)
+
+The PaintLayerNode paints the entire layer with the selected texture inputted by the TexturesNode.
+
+### Copy Texture Node
+![CopyTextureNode](http://puu.sh/DIpl4/1068d87b1d.png)
+
+The CopyTextureNode will copy the texture selected in the nodes dropdown menus, and paints the texture inputted by the TexturesNode wherever the copied texture is located.
+
+### Paint River Node
+![PaintRiverNode](http://puu.sh/DIppF/6313a9bba3.png)
+
+The PaintRiverNode paints the terrain wherever the water layer is above 500 in height. If the above terrain box is ticked, it will only paint wherever the water layer is above 500 in height and above the terrain in height.
+
