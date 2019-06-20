@@ -1,4 +1,4 @@
-### Table of Contents:
+# Table of Contents:
 * [Installation](#installation)
 * [Navigating Unity](#navigating-unity)
 * [Navigating the Editor](#navigating-the-editor)
