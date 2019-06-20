@@ -83,6 +83,14 @@ The CopyTextureNode will copy the texture selected in the nodes dropdown menus, 
 
 The PaintRiverNode paints the terrain wherever the water layer is above 500 in height. If the above terrain box is ticked, it will only paint wherever the water layer is above 500 in height and above the terrain in height.
 
+
+### Conditional Paint Node
+![PaintConditionalNode](http://puu.sh/DIt2K/ea3c3b6ec5.png)
+
+The PaintConditionalNode paints the terrain if all the conditions that are set below are met. If not all conditions are met, it will move on to the next position on the terrain.
+
+Note: The more conditions set especially on maps 4k in size and up take longer to process.
+
 ## Function Nodes
 
 **Function Nodes can be identified by their cyan tints.**
