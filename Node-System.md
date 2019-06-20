@@ -1,7 +1,9 @@
-### Table of Contents:
-* ### [Basics](#basics-1)     
+# Table of Contents:
+* ## [Basics](#basics-1)     
 
-* ### [Nodes](#nodes-1) 
+* ## [Nodes](#nodes-1)
+     * ### [Core Nodes](#core-nodes-1) 
+     * ### [Paint Nodes](#paint-nodes-1) 
 
 # Basics
 ### Creating/Opening
