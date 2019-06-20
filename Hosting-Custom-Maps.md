@@ -49,5 +49,6 @@ If a server hangs when trying to load a map for the first time, it usually indic
 It's recommended to try and load the map without the ocean patrol path being generated to see if it is causing the issues.
 
 The commands to disable OceanPatrolPaths are:
+
      baseboat.generate_paths false
      cargoship.event_enabled false    
