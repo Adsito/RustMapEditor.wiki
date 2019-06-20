@@ -1,12 +1,12 @@
 # Terrain
 ### The 4 Physical Terrain Layers:
-* [Ground](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/General-Map-Conventions/#ground)
+* [Ground](#ground)
 
-* [Biome](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/General-Map-Conventions/#biome)
+* [Biome](#biome)
 
-* [Alpha](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/General-Map-Conventions/#alpha)
+* [Alpha](#alpha)
 
-* [Topology](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/wiki/General-Map-Conventions/#topology)
+* [Topology](#topology)
 ## Ground
 The Ground Layer handles cosmetic textures. This is the flat texture painted onto the terrain. This also includes foliage type displayed on the terrain such as grass, flowers, etc.
 
