@@ -1,4 +1,4 @@
-## Table of Contents
+# Table of Contents
 * [Server Settings](#server-settings)
 * [Map File](#map-files)
 * [Common Issues](#common-issues)
