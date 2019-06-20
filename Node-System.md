@@ -1,4 +1,4 @@
-# Table of Contents:
+# Table of Contents
 * ## [Basics](#basics-1)     
 
 * ## [Nodes](#nodes-1)
