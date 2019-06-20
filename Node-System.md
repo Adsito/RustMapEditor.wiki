@@ -94,4 +94,13 @@ The 2 ClearNodes clear the inputted Alpha or Topology layer, wiping over them an
 
 ClearLayer will only clear the Topology layer currently selected, if you need to clear all the topology layers then use ClearAllLayers. ClearAllLayers will also work for the Alpha layer, although it is redundant due to the Alpha layer not having any sublayers.
 
+### Invert Nodes
+![InvertNodes](http://puu.sh/DIpAK/1524d83352.png)
 
+The 2 normal InvertNodes invert the inputted Alpha or Topology layer, swapping the active and inactive textures around.
+
+InvertLayer will only clear the Topology layer currently selected, if you need to invert all the topology layers then use InvertAllLayers. InvertAllLayers will also work for the Alpha layer, although it is redundant due to the Alpha layer not having any sublayers.
+
+![InvertHeightmapNode](http://puu.sh/DIpDd/ece43d67e3.png)
+
+The InvertHeightMapNode simply flips the heightmap in on itself.
