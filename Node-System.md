@@ -3,7 +3,8 @@
 
 * ## [Nodes](#nodes-1)
      * ### [Core Nodes](#core-nodes-1) 
-     * ### [Paint Nodes](#paint-nodes-1) 
+     * ### [Paint Nodes](#paint-nodes-1)
+     * ### [Function Nodes](#function-nodes-1) 
 
 # Basics
 ### Creating/Opening
@@ -45,7 +46,9 @@ The TexturesNode needs to be connected to a Paint Node, else when it is run it w
 
 ## Paint Nodes
 
-**Paint Nodes can all be identified by their purple tints.**
+Paint nodes are nodes that can be used to directly paint the terrain.
+
+**Paint Nodes can be identified by their purple tints.**
 
 ### Paint Height Node
 ![PaintHeightNode](http://puu.sh/DHAUE/5542cc0707.png)
@@ -79,4 +82,16 @@ The CopyTextureNode will copy the texture selected in the nodes dropdown menus, 
 ![PaintRiverNode](http://puu.sh/DIppF/6313a9bba3.png)
 
 The PaintRiverNode paints the terrain wherever the water layer is above 500 in height. If the above terrain box is ticked, it will only paint wherever the water layer is above 500 in height and above the terrain in height.
+
+## Function Nodes
+
+**Function Nodes can be identified by their cyan tints.**
+
+### Clear Nodes
+![ClearNodes](http://puu.sh/DIpx3/6e4b33e4ed.png)
+
+The 2 ClearNodes clear the inputted Alpha or Topology layer, wiping over them and painting with the inactive texture.
+
+ClearLayer will only clear the Topology layer currently selected, if you need to clear all the topology layers then use ClearAllLayers. ClearAllLayers will also work for the Alpha layer, although it is redundant due to the Alpha layer not having any sublayers.
+
 
