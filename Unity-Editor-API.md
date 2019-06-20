@@ -1,6 +1,10 @@
-# Rust-Map-Editor-Unity API
+## Table of Contents:
+* [Accessing Map Data]()
+* [Saving Map Data]()
 
-### Table of Contents:
-1) 
-     * [Loading Map Data]()
-     * [Saving Map Data]()
+## Accessing Map Data
+* [Texture Maps]()
+* [HeightMaps]()
+* [WaterMaps]()
+ 
+### Texture Maps
