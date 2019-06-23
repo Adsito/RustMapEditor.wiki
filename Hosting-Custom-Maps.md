@@ -3,7 +3,7 @@
 * [Map File](#map-files)
 * [Common Issues](#common-issues)
 
-https://youtu.be/5uVE9XPhLq4
+[Video of the topic](https://youtu.be/5uVE9XPhLq4)
 
 ### Server Settings
 Custom maps need certain settings set on the server before it will be able to load.
