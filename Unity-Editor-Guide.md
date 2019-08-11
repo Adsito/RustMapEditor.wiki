@@ -14,7 +14,7 @@
 ![Versions](http://puu.sh/DHBpS/5613e9ef1a.png)
 ![Packages](http://puu.sh/DHBqf/8be49d05e1.png)
 
-3. [Download the Editor](https://github.com/RustMapMaking/Rust-Map-Editor-Unity/releases)
+3. [Download the Editor](https://github.com/RustMapMaking/Editor/releases)
 4. Unzip the file to a place on your PC.
 5. In Unity Hub, click open in the top right and select the Rust-Map-Editor-Unity-master folder.
 
