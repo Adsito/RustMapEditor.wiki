@@ -58,9 +58,7 @@ Prefabs are shown in the editor as white cubes. Prefabs also have an option to l
 ### Notes
 - Maps need to be hosted on websites in order for other players to download them (You can use a local path if just testing on your own network)
 - If you get a FileMismatch error that means you already have the file but it doesn't match the one on the server. To delete the copy of the map on your PC just open console in game by hitting F1 and look for the map file name it was trying to download. Then find it in this directory "C:\Program Files (x86)\Steam\steamapps\common\Rust\maps" and delete it. If you're still getting this error that means the server already has the map but it doesn't match the one being downloaded from the website. 
-- Moving terrains around won't do anything. The editor will only export the heightmap.
 - !Important! Water needs to be at 500. It can go over but if it's under 500 it will still count as water but look like land. Use the flatten option from the terrain editor to set it to 500.
-- If you get a `NullReferenceException: Object reference not set to an instance of an object` error message you probably have water disabled. Select the `Water` object from the Hierarchy and in the Inspector select the checkbox by its name to enable it.
 - Rust's alphamaps resolution can only go up to 2048, so maps made over 4096 in size will have less detail per tile as the heightmap will be twice the resolution.
 - If the scene view camera clips through the terrain when too close, click on the terrain with Middle Mouse Button to have Unity refocus on the terrain and turn off clipping of the terrain.
 
